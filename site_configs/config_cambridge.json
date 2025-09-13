@@ -1,0 +1,136 @@
+{
+  "site_name": "cambridge",
+  "site_type": "static",
+  "start_urls": [
+    "https://www.undergraduate.study.cam.ac.uk/courses?ucam-ref=homepage-signpost"
+  ],
+  
+  "selectors": {
+    "course_code": {
+      "type": "css",
+      "value": "h1::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "course_name": {
+      "type": "css",
+      "value": "h1::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "department": {
+      "type": "css",
+      "value": ".breadcrumb-trail a:nth-child(2)::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    }
+  },
+  
+  "advanced_extractors": {
+    "description": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Overview",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "course_outline": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course outline",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "key_information": {
+      "method": "extract_between_elements",
+      "params": {
+        "start_selector": "#block-views-course-views-block-1 > div.campl-content-container",
+        "end_selector": "#block-system-main > div > div > div > div > div > div:nth-child(3)",
+        "include_start": true
+      }
+    },
+    "entry_requirements": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Entry requirements",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    }
+  },
+
+  "navigation": {
+    "levels": [
+      {
+        "name": "course",
+        "is_target": true,
+        "link_selector": {
+          "type": "css",
+          "value": "#block-system-main a::attr(href)"
+        },
+        "link_filter": {
+          "type": "contains",
+          "value": "/courses/"
+        }
+      }
+    ],
+    "alternative_paths": [
+      {
+        "description": "专业路径",
+        "starting_url": "https://www.undergraduate.study.cam.ac.uk/courses/subjects",
+        "levels": [
+          {
+            "name": "subject",
+            "link_selector": {
+              "type": "css",
+              "value": ".subject-list a::attr(href)"
+            }
+          },
+          {
+            "name": "course",
+            "is_target": true,
+            "link_selector": {
+              "type": "css",
+              "value": ".course-list a::attr(href)"
+            }
+          }
+        ]
+      }
+    ]
+  },
+
+  "external_pages": [
+    {
+      "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
+      "field": "minimum_offer_level",
+      "method": "extract_labeled_field",
+      "params": {
+        "field_label": "China",
+        "container_selector": "div.china.country"
+      }
+    },
+    {
+      "url": "https://www.undergraduate.study.cam.ac.uk/applying/entrance-requirements/english-language-requirements",
+      "field": "english_requirements",
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "English language requirements",
+        "heading_tags": ["h2"]
+      }
+    }
+  ],
+
+  "settings": {
+    "download_delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  },
+
+  "processors": {
+    "clean_text": {
+      "remove_extra_spaces": true,
+      "remove_newlines": false
+    }
+  }
+}

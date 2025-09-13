@@ -1,0 +1,130 @@
+{
+  "site_name": "manchester",
+  "site_type": "static",
+  "start_urls": [
+    "https://www.manchester.ac.uk/study/undergraduate/courses/2025/xml/"
+  ],
+  
+  "settings": {
+    "year": "2025",
+    "download_delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  },
+  
+  "selectors": {
+    "course_name": {
+      "type": "xpath",
+      "value": "//div[@class='title']/a/text()[1]",
+      "mode": "static"
+    },
+    "degree": {
+      "type": "css",
+      "value": "div.degree::text",
+      "mode": "static"
+    },
+    "duration": {
+      "type": "css",
+      "value": "div.duration::text",
+      "mode": "static"
+    },
+    "ucas": {
+      "type": "css",
+      "value": "div.ucas::text",
+      "mode": "static"
+    }
+  },
+  
+  "advanced_extractors": {
+    "course_overview": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course overview",
+        "heading_tags": ["h3"],
+        "until_next_heading": true
+      }
+    },
+    "contact_details": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Contact details",
+        "heading_tags": ["h3"],
+        "until_next_heading": true
+      }
+    },
+    "international_baccalaureate": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "International Baccalaureate",
+        "heading_tags": ["h2"],
+        "until_next_heading": true
+      }
+    },
+    "english_language": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "English language",
+        "heading_tags": ["h2"],
+        "until_next_heading": true
+      }
+    },
+    "course_description": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course description",
+        "heading_tags": ["h2"],
+        "until_next_heading": true
+      }
+    },
+    "career_opportunities": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Career opportunities",
+        "heading_tags": ["h2"],
+        "until_next_heading": true
+      }
+    }
+  },
+  
+  "navigation": {
+    "levels": [
+      {
+        "name": "course_list",
+        "link_selector": {
+          "type": "xpath",
+          "value": "//div[@class='title']/a/@href"
+        }
+      },
+      {
+        "name": "course",
+        "is_target": true,
+        "sections": [
+          {
+            "name": "main",
+            "url_suffix": "",
+            "fields": ["course_overview", "contact_details"]
+          },
+          {
+            "name": "entry_requirements",
+            "url_suffix": "entry-requirements/",
+            "fields": ["international_baccalaureate", "english_language"]
+          },
+          {
+            "name": "fees",
+            "url_suffix": "fees-and-funding/",
+            "fields": ["international_fees"]
+          },
+          {
+            "name": "course_details",
+            "url_suffix": "course-details/",
+            "fields": ["course_description"]
+          },
+          {
+            "name": "careers",
+            "url_suffix": "careers/",
+            "fields": ["career_opportunities"]
+          }
+        ]
+      }
+    ]
+  }
+}

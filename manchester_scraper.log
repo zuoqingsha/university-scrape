@@ -1,0 +1,75 @@
+2025-03-21 10:16:04,992 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_101604.json --logfile logs/manchester_20250321_101604.log --loglevel INFO -a year=2025
+2025-03-21 10:16:48,836 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_101604.json
+2025-03-21 10:16:48,854 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 10:16:48,855 - manchester_scraper - INFO - 学位类型: BEng, BEng/MEng, MBChB, BSc/MEng, Foundation Course, MChem, BDS, BA, BASS, BSc/MEnvSci, BNurs, MusB, MMath, BMidwif, BAEcon, MEarthSci, MPhys, MPlan, BSc/MChem, BSocSc, LLB, BSc/MEarthSci, MPRE, MPharm, BSc/MPhys, MEng, MMath&Phys, MEnvSci, MSci, BSc
+2025-03-21 10:16:48,855 - manchester_scraper - INFO - 课程时长: 3 years, 5 years, 6 years, 4 years, See full entry, 1 year, 3 or 4 years
+2025-03-21 10:29:18,995 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_102918.json --logfile logs/manchester_20250321_102918.log --loglevel INFO -a year=2025
+2025-03-21 10:29:44,625 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_102918.json
+2025-03-21 10:29:44,644 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 10:29:44,647 - manchester_scraper - INFO - 学位类型: BEng/MEng, BMidwif, BSc/MEnvSci, MChem, BSc/MPhys, MMath, BEng, LLB, MEnvSci, Foundation Course, BSc/MEarthSci, MEarthSci, MMath&Phys, MPharm, BAEcon, MPlan, MusB, BSc/MEng, BSc, MPhys, BNurs, BA, MBChB, MEng, BSc/MChem, BSocSc, BASS, MSci, MPRE, BDS
+2025-03-21 10:29:44,647 - manchester_scraper - INFO - 课程时长: 4 years, 1 year, 3 or 4 years, 3 years, See full entry, 5 years, 6 years
+2025-03-21 10:52:00,663 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_105200.json --logfile logs/manchester_20250321_105200.log --loglevel INFO -a year=2025
+2025-03-21 10:52:27,137 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_105200.json
+2025-03-21 10:52:27,154 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 10:52:27,155 - manchester_scraper - INFO - 学位类型: BSc/MChem, BSc/MPhys, BA, BSc/MEng, BSc/MEnvSci, MMath&Phys, MMath, MBChB, BDS, BAEcon, MChem, MPhys, MusB, BEng/MEng, MPharm, MEng, BSocSc, BMidwif, BASS, BSc, BEng, MSci, LLB, MPlan, BSc/MEarthSci, MPRE, Foundation Course, MEnvSci, BNurs, MEarthSci
+2025-03-21 10:52:27,155 - manchester_scraper - INFO - 课程时长: 4 years, 5 years, 6 years, 1 year, 3 or 4 years, 3 years, See full entry
+2025-03-21 12:26:35,716 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_122635.json --logfile logs/manchester_20250321_122635.log --loglevel INFO -a year=2025
+2025-03-21 12:37:04,660 - manchester_scraper - INFO - Scrapy版本: 2.12.0
+2025-03-21 12:37:04,662 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_123704.json --logfile logs/manchester_20250321_123704.log --loglevel INFO -a year=2025
+2025-03-21 12:46:37,792 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_124637.json --logfile logs/manchester_20250321_124637.log --loglevel INFO -a year=2025
+2025-03-21 12:49:54,183 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_124954.json --logfile logs/manchester_20250321_124954.log --loglevel INFO -a year=2025
+2025-03-21 18:37:41,981 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_183741.json --logfile logs/manchester_20250321_183741.log --loglevel INFO -a year=2025
+2025-03-21 18:49:35,886 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_184935.json --logfile logs/manchester_20250321_184935.log --loglevel INFO -a year=2025
+2025-03-21 19:00:40,890 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_184935.json
+2025-03-21 19:00:40,903 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 19:00:40,905 - manchester_scraper - INFO - 学位类型: BSc, MMath, BASS, BSc/MEnvSci, BSc/MEarthSci, Foundation Course, MEarthSci, MChem, MMath&Phys, BAEcon, BEng, MPhys, BSc/MPhys, MEng, LLB, BSocSc, MEnvSci, MPRE, BNurs, MSci, BSc/MEng, MusB, MBChB, MPharm, BSc/MChem, BEng/MEng, MPlan, BMidwif, BA, BDS
+2025-03-21 19:00:40,905 - manchester_scraper - INFO - 课程时长: 5 years, 3 or 4 years, See full entry, 1 year, 4 years, 6 years, 3 years
+2025-03-21 19:27:49,572 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_192749.json --logfile logs/manchester_20250321_192749.log --loglevel INFO -a year=2025
+2025-03-21 19:30:32,614 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_193032.json --logfile logs/manchester_20250321_193032.log --loglevel INFO -a year=2025
+2025-03-21 19:31:21,194 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_193032.json
+2025-03-21 19:31:21,206 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 19:31:21,207 - manchester_scraper - INFO - 学位类型: MusB, BNurs, BSocSc, BSc/MEnvSci, MEng, BA, BSc/MEng, MEarthSci, BAEcon, MSci, MChem, MPlan, MMath, BSc, BEng/MEng, Foundation Course, MPharm, BDS, BSc/MEarthSci, BASS, MMath&Phys, MEnvSci, MPhys, BSc/MChem, MPRE, BSc/MPhys, MBChB, BMidwif, BEng, LLB
+2025-03-21 19:31:21,207 - manchester_scraper - INFO - 课程时长: 4 years, 1 year, 3 years, 5 years, 6 years, 3 or 4 years, See full entry
+2025-03-21 19:34:29,425 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_193429.json --logfile logs/manchester_20250321_193429.log --loglevel INFO -a year=2025
+2025-03-21 19:35:17,754 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_193429.json
+2025-03-21 19:35:17,771 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 19:35:17,772 - manchester_scraper - INFO - 学位类型: BSc/MEng, BMidwif, BASS, MBChB, BSc/MEarthSci, MPRE, MPhys, Foundation Course, BSc/MPhys, BEng/MEng, BSocSc, MPharm, BAEcon, BEng, MEarthSci, LLB, MEng, MMath&Phys, MMath, BSc/MEnvSci, BSc/MChem, MSci, BA, BSc, MChem, MusB, BDS, MPlan, BNurs, MEnvSci
+2025-03-21 19:35:17,772 - manchester_scraper - INFO - 课程时长: 1 year, 5 years, See full entry, 6 years, 4 years, 3 years, 3 or 4 years
+2025-03-21 19:39:23,326 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250321_193923.json --logfile logs/manchester_20250321_193923.log --loglevel INFO -a year=2025
+2025-03-21 19:40:04,127 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250321_193923.json
+2025-03-21 19:40:04,141 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-21 19:40:04,142 - manchester_scraper - INFO - 学位类型: BSc/MEng, BA, LLB, MusB, BDS, BAEcon, MSci, BSc, BEng/MEng, MPRE, MEnvSci, MPharm, BSc/MPhys, MPhys, Foundation Course, BMidwif, MEarthSci, BSocSc, MChem, BSc/MEnvSci, MBChB, BASS, BEng, MMath, BSc/MChem, BNurs, BSc/MEarthSci, MMath&Phys, MPlan, MEng
+2025-03-21 19:40:04,142 - manchester_scraper - INFO - 课程时长: 5 years, 6 years, 1 year, 3 or 4 years, 3 years, See full entry, 4 years
+2025-03-22 14:57:02,706 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_145702.json --logfile logs/manchester_20250322_145702.log --loglevel INFO -a year=2025
+2025-03-22 15:01:52,489 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_150152.json --logfile logs/manchester_20250322_150152.log --loglevel INFO -a year=2025
+2025-03-22 15:09:04,687 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_150904.json --logfile logs/manchester_20250322_150904.log --loglevel INFO -a year=2025
+2025-03-22 15:19:42,001 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_150904.json
+2025-03-22 15:19:42,010 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 15:19:42,011 - manchester_scraper - INFO - 学位类型: MusB, LLB, Foundation Course, MEnvSci, BSc/MEng, BMidwif, BSc, BDS, MBChB, BEng, MMath&Phys, MPlan, MPharm, BA, BSc/MPhys, MEng, BSc/MEnvSci, MPhys, BNurs, BEng/MEng, MPRE, MChem, MEarthSci, BASS, BSocSc, BSc/MChem, MMath, BAEcon, BSc/MEarthSci, MSci
+2025-03-22 15:19:42,011 - manchester_scraper - INFO - 课程时长: See full entry, 4 years, 3 or 4 years, 5 years, 6 years, 3 years, 1 year
+2025-03-22 15:42:00,297 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_154200.json --logfile logs/manchester_20250322_154200.log --loglevel INFO -a year=2025
+2025-03-22 15:42:38,773 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_154200.json
+2025-03-22 15:42:38,787 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 15:42:38,788 - manchester_scraper - INFO - 学位类型: MMath&Phys, MSci, BSc, MPlan, MPhys, BDS, BMidwif, Foundation Course, MPharm, BEng/MEng, BSc/MEng, MEng, MMath, BSocSc, BSc/MEnvSci, BAEcon, MChem, MEarthSci, BSc/MPhys, MusB, BSc/MEarthSci, BA, BEng, MPRE, BSc/MChem, BNurs, MEnvSci, BASS, LLB, MBChB
+2025-03-22 15:42:38,789 - manchester_scraper - INFO - 课程时长: 4 years, 5 years, 3 years, 1 year, 6 years, 3 or 4 years, See full entry
+2025-03-22 16:24:23,590 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_162423.json --logfile logs/manchester_20250322_162423.log --loglevel INFO -a year=2025
+2025-03-22 17:07:24,614 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_170724.json --logfile logs/manchester_20250322_170724.log --loglevel INFO -a year=2025
+2025-03-22 17:08:12,684 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_170724.json
+2025-03-22 17:08:12,695 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 17:08:12,696 - manchester_scraper - INFO - 学位类型: MEnvSci, BSc/MEarthSci, BSocSc, MMath, MEarthSci, LLB, MBChB, BA, BSc, BASS, BAEcon, BMidwif, BSc/MEnvSci, MPhys, BEng/MEng, MMath&Phys, Foundation Course, BNurs, MSci, MChem, BSc/MEng, MPlan, MusB, MEng, BSc/MPhys, BEng, MPharm, MPRE, BSc/MChem, BDS
+2025-03-22 17:08:12,697 - manchester_scraper - INFO - 课程时长: 1 year, 4 years, 3 years, See full entry, 5 years, 6 years, 3 or 4 years
+2025-03-22 17:21:41,754 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_172141.json --logfile logs/manchester_20250322_172141.log --loglevel INFO -a year=2025
+2025-03-22 17:22:37,979 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_172141.json
+2025-03-22 17:22:37,993 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 17:22:37,994 - manchester_scraper - INFO - 学位类型: BSc, MEarthSci, MBChB, MEnvSci, MPhys, BASS, BA, BNurs, MEng, MPharm, BEng, BSc/MPhys, MMath, MChem, BDS, MPlan, BSc/MEarthSci, Foundation Course, BSocSc, BAEcon, MSci, MusB, MMath&Phys, BEng/MEng, BSc/MEnvSci, BMidwif, MPRE, BSc/MChem, LLB, BSc/MEng
+2025-03-22 17:22:37,995 - manchester_scraper - INFO - 课程时长: 3 or 4 years, 4 years, See full entry, 3 years, 5 years, 1 year, 6 years
+2025-03-22 17:36:19,263 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_173619.json --logfile logs/manchester_20250322_173619.log --loglevel INFO -a year=2025
+2025-03-22 17:37:09,557 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_173619.json
+2025-03-22 17:37:09,569 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 17:37:09,571 - manchester_scraper - INFO - 学位类型: MEarthSci, BSc/MEarthSci, MusB, MPhys, MChem, BEng, BSocSc, MPlan, BDS, MBChB, MEng, BSc/MPhys, BA, BNurs, MPharm, MPRE, BSc/MEng, BAEcon, BSc/MEnvSci, MEnvSci, MMath, BMidwif, MSci, BSc, BASS, MMath&Phys, BEng/MEng, LLB, Foundation Course, BSc/MChem
+2025-03-22 17:37:09,571 - manchester_scraper - INFO - 课程时长: 4 years including a work placement, 1 (as part of 4 yr integrated degree programme), 48 Months. [Full-Time], 4 Years, 4 yrs, 1 year, 4 Years Full-Time, 1 year (as part of 4/5 year integrated degree), 6 years, 3 years, 4 years with optional placement, 5 years, BMidwif: 3 years, master's: 4 years, 4 years including a placement year, 4 years, 3 Years, 3 years FT, 3 years or 4 years, 3 years, 4 Years Full Time, 3 years full-time, 4 years full-time, 3 years/4 years for MNurs, 3 years (4 years with Study Abroad/Placement Year), 3 or 4 years, 3 Years Full-Time, 1 (as part of 4/5 yr integrated degree programme), 4 years (full-time)
+2025-03-22 17:39:38,865 - manchester_scraper - INFO - 启动曼彻斯特爬虫: scrapy crawl manchester -o data/manchester_20250322_173938.json --logfile logs/manchester_20250322_173938.log --loglevel INFO -a year=2025
+2025-03-22 17:40:28,425 - manchester_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_20250322_173938.json
+2025-03-22 17:40:28,436 - manchester_scraper - INFO - 共爬取 422 个课程
+2025-03-22 17:40:28,437 - manchester_scraper - INFO - 学位类型: BA, MPhys, LLB, BAEcon, MPharm, MPRE, MChem, BMidwif, BSc/MEarthSci, MusB, BSocSc, BSc, MEng, BSc/MChem, MEarthSci, Foundation Course, BNurs, MBChB, BDS, MPlan, MMath, BSc/MEnvSci, BEng, BEng/MEng, MEnvSci, MMath&Phys, BSc/MEng, BASS, MSci, BSc/MPhys
+2025-03-22 17:40:28,438 - manchester_scraper - INFO - 课程时长: 4 years including a placement year, 1 (as part of 4/5 yr integrated degree programme), 3 years (4 years with Study Abroad/Placement Year), 3 years/4 years for MNurs, 3 years, 4 years with optional placement, 4 Years, 3 years FT, 4 yrs, BMidwif: 3 years, master's: 4 years, 4 Years Full Time, 3 years, 3 Years, 3 or 4 years, 3 years full-time, 3 Years Full-Time, 48 Months. [Full-Time], 4 years (full-time), 4 Years Full-Time, 3 years or 4 years, 1 (as part of 4 yr integrated degree programme), 4 years including a work placement, 1 year, 5 years, 1 year (as part of 4/5 year integrated degree), 4 years, 6 years, 4 years full-time

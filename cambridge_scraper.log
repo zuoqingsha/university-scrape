@@ -1,0 +1,35 @@
+2025-03-20 09:21:03,209 - cambridge_scraper - INFO - Starting Cambridge spider: scrapy crawl cambridge -o data/cambridge_20250320_092103.json --logfile logs/cambridge_20250320_092103.log --loglevel INFO
+2025-03-20 09:21:06,946 - cambridge_scraper - INFO - Spider completed successfully, output saved to data/cambridge_20250320_092103.json
+2025-03-20 09:21:06,948 - cambridge_scraper - INFO - Scraped 1 courses
+2025-03-20 09:21:54,493 - cambridge_scraper - INFO - Starting Cambridge spider: scrapy crawl cambridge -o data/cambridge_20250320_092154.json --logfile logs/cambridge_20250320_092154.log --loglevel INFO
+2025-03-20 09:21:58,497 - cambridge_scraper - INFO - Spider completed successfully, output saved to data/cambridge_20250320_092154.json
+2025-03-20 09:21:58,500 - cambridge_scraper - INFO - Scraped 1 courses
+2025-03-20 09:23:14,901 - cambridge_scraper - INFO - Starting Cambridge spider: scrapy crawl cambridge -o data/cambridge_20250320_092314.json --logfile logs/cambridge_20250320_092314.log --loglevel INFO
+2025-03-20 09:23:29,394 - cambridge_scraper - INFO - Spider completed successfully, output saved to data/cambridge_20250320_092314.json
+2025-03-20 09:23:29,396 - cambridge_scraper - INFO - Scraped 0 courses
+2025-03-20 09:25:54,224 - cambridge_scraper - INFO - Starting Cambridge spider: scrapy crawl cambridge -o data/cambridge_20250320_092554.json --logfile logs/cambridge_20250320_092554.log --loglevel INFO
+2025-03-20 09:26:44,508 - cambridge_scraper - INFO - Spider completed successfully, output saved to data/cambridge_20250320_092554.json
+2025-03-20 09:26:44,512 - cambridge_scraper - INFO - Scraped 32 courses
+2025-03-20 09:51:37,721 - cambridge_scraper - INFO - Starting Cambridge spider: scrapy crawl cambridge -o data/cambridge_20250320_095137.json --logfile logs/cambridge_20250320_095137.log --loglevel INFO
+2025-03-20 09:52:27,929 - cambridge_scraper - INFO - Spider completed successfully, output saved to data/cambridge_20250320_095137.json
+2025-03-20 09:52:27,932 - cambridge_scraper - INFO - Scraped 32 courses
+2025-03-20 10:19:40,432 - cambridge_scraper - INFO - 启动剑桥爬虫: scrapy crawl cambridge -o data/cambridge_20250320_101940.json --logfile logs/cambridge_20250320_101940.log --loglevel INFO
+2025-03-20 10:19:44,597 - cambridge_scraper - INFO - 爬虫成功完成，输出保存到 data/cambridge_20250320_101940.json
+2025-03-20 10:19:44,599 - cambridge_scraper - INFO - 共爬取 0 个课程
+2025-03-20 10:19:44,599 - cambridge_scraper - INFO - 涵盖 0 个院系
+2025-03-20 10:19:44,599 - cambridge_scraper - INFO - 课程类型: 
+2025-03-20 10:21:35,605 - cambridge_scraper - INFO - 启动剑桥爬虫: scrapy crawl cambridge -o data/cambridge_20250320_102135.json --logfile logs/cambridge_20250320_102135.log --loglevel INFO
+2025-03-20 10:21:40,416 - cambridge_scraper - INFO - 爬虫成功完成，输出保存到 data/cambridge_20250320_102135.json
+2025-03-20 10:21:40,418 - cambridge_scraper - INFO - 共爬取 32 个课程
+2025-03-20 10:21:40,418 - cambridge_scraper - INFO - 涵盖 0 个院系
+2025-03-20 10:21:40,418 - cambridge_scraper - INFO - 课程类型: 
+2025-03-20 11:07:10,869 - cambridge_scraper - INFO - 启动剑桥爬虫: scrapy crawl cambridge -o data/cambridge_20250320_110710.json --logfile logs/cambridge_20250320_110710.log --loglevel INFO
+2025-03-20 11:07:17,544 - cambridge_scraper - INFO - 爬虫成功完成，输出保存到 data/cambridge_20250320_110710.json
+2025-03-20 11:07:17,546 - cambridge_scraper - INFO - 共爬取 32 个课程
+2025-03-20 11:07:17,547 - cambridge_scraper - INFO - 涵盖 0 个院系
+2025-03-20 11:07:17,547 - cambridge_scraper - INFO - 课程类型: 
+2025-03-21 10:53:00,196 - cambridge_scraper - INFO - 启动剑桥爬虫: scrapy crawl cambridge -o data/cambridge_20250321_105300.json --logfile logs/cambridge_20250321_105300.log --loglevel INFO
+2025-03-21 10:53:53,877 - cambridge_scraper - INFO - 爬虫成功完成，输出保存到 data/cambridge_20250321_105300.json
+2025-03-21 10:53:53,879 - cambridge_scraper - INFO - 共爬取 32 个课程
+2025-03-21 10:53:53,880 - cambridge_scraper - INFO - 涵盖 0 个院系
+2025-03-21 10:53:53,880 - cambridge_scraper - INFO - 课程类型: 

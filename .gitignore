@@ -1,0 +1,11 @@
+# Ignore Scrapy cache directory
+.scrapy/
+
+# Ignore code download directory
+code_download/
+
+# Ignore data directory
+data/
+
+# Ignore logs directory
+logs/

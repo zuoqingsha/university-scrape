@@ -1,0 +1,106 @@
+{
+  "site_name": "university_name",
+  "site_type": "static",
+  "start_urls": [
+    "https://example.edu/courses"
+  ],
+  
+  "selectors": {
+    "course_code": {
+      "type": "css",
+      "value": "span.course-code::text",
+      "mode": "static",
+      "processors": ["clean_text", "extract_course_code"]
+    },
+    "course_name": {
+      "type": "css",
+      "value": "h1.course-title::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "description": {
+      "type": "css",
+      "value": "div.course-description p::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "credits": {
+      "type": "css",
+      "value": "span.course-credits::text",
+      "mode": "static",
+      "processors": ["clean_text", "normalize_credits"]
+    },
+    "instructors": {
+      "type": "css",
+      "value": "div.instructor-info::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "prerequisites": {
+      "type": "css",
+      "value": "div.prerequisites::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "schedule": {
+      "type": "css",
+      "value": "div.schedule::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "location": {
+      "type": "css",
+      "value": "div.location::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "term": {
+      "type": "css",
+      "value": "div.term::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    },
+    "department": {
+      "type": "css",
+      "value": "div.department::text",
+      "mode": "static",
+      "processors": ["clean_text"]
+    }
+  },
+
+  "navigation": {
+    "levels": [
+      {
+        "name": "department",
+        "link_selector": {
+          "type": "css",
+          "value": "div.departments a::attr(href)"
+        }
+      },
+      {
+        "name": "course",
+        "is_target": true,
+        "link_selector": {
+          "type": "css",
+          "value": "div.courses a::attr(href)"
+        }
+      }
+    ]
+  },
+  
+  "settings": {
+    "download_delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  },
+  
+  "processors": {
+    "date_format": {
+      "fmt": "%Y-%m-%d"
+    },
+    "normalize_credits": {},
+    "clean_text": {
+      "remove_extra_spaces": true,
+      "remove_newlines": false
+    }
+  }
+}

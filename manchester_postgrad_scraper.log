@@ -1,0 +1,61 @@
+2025-03-22 10:42:09,729 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_104209.json --logfile logs/manchester_postgrad_20250322_104209.log --loglevel INFO -a year=2025
+2025-03-22 10:52:07,904 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_105207.json --logfile logs/manchester_postgrad_20250322_105207.log --loglevel INFO -a year=2025
+2025-03-22 11:12:05,942 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_105207.json
+2025-03-22 11:12:05,976 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 11:12:05,980 - manchester_postgrad_scraper - INFO - 学位类型: MArch, MSc, MSc (Clin), MRes, MEd, PG Credit, MSc/PGDip/PGCert, MA, PGCE, PGDip, MPH, MClin Res, PGCert, MLA, CPD, PG credit, MRes/PGDip/PGCert, MSc/PGDip, MusM, MA/PGDip, LLM, MBA
+2025-03-22 11:12:05,980 - manchester_postgrad_scraper - INFO - 课程时长: See full entry, 1 or 2 years, 1 year, Up to 3 years, Up to 5 years, Up to 4 years, 2 years, 3 years
+2025-03-22 11:18:17,311 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_111817.json --logfile logs/manchester_postgrad_20250322_111817.log --loglevel INFO -a year=2025
+2025-03-22 11:18:53,026 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_111817.json
+2025-03-22 11:18:53,047 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 11:18:53,048 - manchester_postgrad_scraper - INFO - 学位类型: PG credit, PGCE, MSc/PGDip/PGCert, MA/PGDip, LLM, MArch, MBA, MusM, CPD, MRes/PGDip/PGCert, MPH, PGCert, MSc/PGDip, PG Credit, MA, MClin Res, MSc, MSc (Clin), MEd, MLA, PGDip, MRes
+2025-03-22 11:18:53,048 - manchester_postgrad_scraper - INFO - 课程时长: Up to 5 years, 3 years, 2 years, Up to 4 years, Up to 3 years, 1 year, 1 or 2 years, See full entry
+2025-03-22 14:53:08,922 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_145308.json --logfile logs/manchester_postgrad_20250322_145308.log --loglevel INFO -a year=2025
+2025-03-22 14:54:02,297 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_145308.json
+2025-03-22 14:54:02,313 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 14:54:02,315 - manchester_postgrad_scraper - INFO - 学位类型: MSc/PGDip, MSc/PGDip/PGCert, MClin Res, LLM, MPH, MBA, MArch, MLA, MusM, PG Credit, PGCert, PG credit, MSc (Clin), MRes, CPD, MRes/PGDip/PGCert, MEd, PGCE, MA, MSc, MA/PGDip, PGDip
+2025-03-22 14:54:02,315 - manchester_postgrad_scraper - INFO - 课程时长: See full entry, 1 year, 2 years, Up to 4 years, 1 or 2 years, 3 years, Up to 3 years, Up to 5 years
+2025-03-22 15:09:08,557 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_150908.json --logfile logs/manchester_postgrad_20250322_150908.log --loglevel INFO -a year=2025
+2025-03-22 15:10:16,886 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_150908.json
+2025-03-22 15:10:16,902 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 15:10:16,903 - manchester_postgrad_scraper - INFO - 学位类型: LLM, MSc (Clin), MRes, MPH, MEd, PGCert, MSc/PGDip, MA/PGDip, MusM, MArch, PG credit, MSc, MRes/PGDip/PGCert, PG Credit, CPD, PGDip, MBA, MSc/PGDip/PGCert, MA, PGCE, MLA, MClin Res
+2025-03-22 15:10:16,903 - manchester_postgrad_scraper - INFO - 课程时长: 1 or 2 years, Up to 5 years, Up to 4 years, Up to 3 years, 1 year, 2 years, 3 years, See full entry
+2025-03-22 15:22:21,552 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_152221.json --logfile logs/manchester_postgrad_20250322_152221.log --loglevel INFO -a year=2025
+2025-03-22 15:23:12,101 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_152221.json
+2025-03-22 15:23:12,122 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 15:23:12,123 - manchester_postgrad_scraper - INFO - 学位类型: MusM, MPH, MA, MClin Res, MRes, MSc (Clin), MLA, PGDip, MArch, MEd, LLM, MSc, PG credit, MA/PGDip, MSc/PGDip, MBA, MRes/PGDip/PGCert, MSc/PGDip/PGCert, CPD, PGCE, PG Credit, PGCert
+2025-03-22 15:23:12,124 - manchester_postgrad_scraper - INFO - 课程时长: 1 or 2 years, Up to 4 years, See full entry, 3 years, Up to 3 years, Up to 5 years, 1 year, 2 years
+2025-03-22 15:27:51,291 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_152751.json --logfile logs/manchester_postgrad_20250322_152751.log --loglevel INFO -a year=2025
+2025-03-22 15:28:29,782 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_152751.json
+2025-03-22 15:28:29,824 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 15:28:29,827 - manchester_postgrad_scraper - INFO - 学位类型: MBA, LLM, MA/PGDip, MClin Res, PG Credit, MA, MSc, PGDip, PGCE, MArch, MSc/PGDip/PGCert, PG credit, MRes, MPH, MSc (Clin), MLA, MEd, MRes/PGDip/PGCert, MSc/PGDip, CPD, MusM, PGCert
+2025-03-22 15:28:29,827 - manchester_postgrad_scraper - INFO - 课程时长: 3 years, 1 year, Up to 4 years, See full entry, Up to 3 years, 2 years, Up to 5 years, 1 or 2 years
+2025-03-22 15:34:59,588 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_153459.json --logfile logs/manchester_postgrad_20250322_153459.log --loglevel INFO -a year=2025
+2025-03-22 15:35:38,295 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_153459.json
+2025-03-22 15:35:38,316 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 15:35:38,317 - manchester_postgrad_scraper - INFO - 学位类型: MEd, MClin Res, PG credit, MSc (Clin), MArch, CPD, MPH, MRes/PGDip/PGCert, MRes, PGCert, MSc/PGDip, LLM, MLA, PGCE, MBA, MA, PG Credit, PGDip, MA/PGDip, MSc, MSc/PGDip/PGCert, MusM
+2025-03-22 15:35:38,317 - manchester_postgrad_scraper - INFO - 课程时长: Up to 5 years, 1 year, See full entry, 1 or 2 years, Up to 4 years, 3 years, Up to 3 years, 2 years
+2025-03-22 16:26:42,013 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_162642.json --logfile logs/manchester_postgrad_20250322_162642.log --loglevel INFO -a year=2025
+2025-03-22 16:27:26,684 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_162642.json
+2025-03-22 16:27:26,704 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 16:27:26,705 - manchester_postgrad_scraper - INFO - 学位类型: PG credit, PGCert, MA, MArch, MPH, PGDip, PG Credit, PGCE, MSc, MA/PGDip, MLA, MusM, MEd, MSc (Clin), MRes/PGDip/PGCert, MSc/PGDip, MClin Res, MRes, MSc/PGDip/PGCert, CPD, LLM, MBA
+2025-03-22 16:27:26,705 - manchester_postgrad_scraper - INFO - 课程时长: Up to 3 years, 1 year, 1 or 2 years, Up to 4 years, 3 years, 2 years, Up to 5 years, See full entry
+2025-03-22 16:27:58,593 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_162758.json --logfile logs/manchester_postgrad_20250322_162758.log --loglevel INFO -a year=2025
+2025-03-22 16:28:37,297 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_162758.json
+2025-03-22 16:28:37,321 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 16:28:37,322 - manchester_postgrad_scraper - INFO - 学位类型: MLA, MRes/PGDip/PGCert, LLM, CPD, MA/PGDip, PGCert, MRes, MClin Res, MSc/PGDip/PGCert, MA, MArch, MSc/PGDip, MSc, MSc (Clin), MPH, PG credit, PGDip, MBA, PGCE, MEd, PG Credit, MusM
+2025-03-22 16:28:37,322 - manchester_postgrad_scraper - INFO - 课程时长: 2 years, 1 or 2 years, Up to 3 years, 3 years, Up to 5 years, Up to 4 years, 1 year, See full entry
+2025-03-22 16:54:20,002 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_165420.json --logfile logs/manchester_postgrad_20250322_165420.log --loglevel INFO -a year=2025
+2025-03-22 16:54:57,641 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_165420.json
+2025-03-22 16:54:57,645 - manchester_postgrad_scraper - INFO - 共爬取 51 个课程
+2025-03-22 16:54:57,645 - manchester_postgrad_scraper - INFO - 学位类型: PGCE, MBA, MRes, PG credit, PG Credit, MA, MSc, LLM
+2025-03-22 16:54:57,645 - manchester_postgrad_scraper - INFO - 课程时长: 1 year, 3 years, 1 or 2 years, See full entry, 2 years, Up to 5 years, Up to 3 years
+2025-03-22 16:59:37,564 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_165937.json --logfile logs/manchester_postgrad_20250322_165937.log --loglevel INFO -a year=2025
+2025-03-22 17:00:13,041 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_165937.json
+2025-03-22 17:00:13,045 - manchester_postgrad_scraper - INFO - 共爬取 51 个课程
+2025-03-22 17:00:13,045 - manchester_postgrad_scraper - INFO - 学位类型: MEd, MSc, MA, CPD, MRes, MSc (Clin), PGCE, PGDip, MusM
+2025-03-22 17:00:13,045 - manchester_postgrad_scraper - INFO - 课程时长: 3 years, 1 or 2 years, 1 year, See full entry
+2025-03-22 17:01:51,368 - manchester_postgrad_scraper - INFO - 启动曼彻斯特研究生爬虫: scrapy crawl manchester_postgrad -o data/manchester_postgrad_20250322_170151.json --logfile logs/manchester_postgrad_20250322_170151.log --loglevel INFO -a year=2025
+2025-03-22 17:02:35,714 - manchester_postgrad_scraper - INFO - 爬虫成功完成，输出保存到 data/manchester_postgrad_20250322_170151.json
+2025-03-22 17:02:35,731 - manchester_postgrad_scraper - INFO - 共爬取 335 个课程
+2025-03-22 17:02:35,732 - manchester_postgrad_scraper - INFO - 学位类型: MA/PGDip, MusM, MBA, CPD, MArch, PGDip, PG Credit, LLM, MRes/PGDip/PGCert, PGCert, MClin Res, PG credit, MEd, MA, PGCE, MSc/PGDip/PGCert, MSc, MRes, MSc/PGDip, MLA, MSc (Clin), MPH
+2025-03-22 17:02:35,733 - manchester_postgrad_scraper - INFO - 课程时长: Up to 5 years, 3 years, Up to 3 years, 1 or 2 years, Up to 4 years, 2 years, 1 year, See full entry

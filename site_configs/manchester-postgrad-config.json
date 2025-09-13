@@ -1,0 +1,165 @@
+{
+  "site_name": "manchester_postgrad",
+  "site_type": "static",
+  "start_urls": [
+    "https://www.manchester.ac.uk/study/masters/courses/list/xml/"
+  ],
+  
+  "settings": {
+    "year": "2025",
+    "download_delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+  },
+  
+  "selectors": {
+    "course_name": {
+      "type": "css",
+      "value": "div.title > a::text",
+      "mode": "static"
+    },
+    "degree": {
+      "type": "css",
+      "value": "div.degree::text",
+      "mode": "static"
+    },
+    "duration": {
+      "type": "css",
+      "value": "div.duration::text",
+      "mode": "static"
+    }
+  },
+  
+  "advanced_extractors": {
+    "course_overview": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course overview",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "contact_details": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Contact details",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "how_to_apply": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "How to apply",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "application_consideration": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Application consideration",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "course_description": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course description",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "special_features": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Special features",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "coursework_and_assessment": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Coursework and assessment",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "course_unit_details": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Course unit details",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    },
+    "career_opportunities": {
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "Career opportunities",
+        "heading_tags": ["h2", "h3"],
+        "until_next_heading": true
+      }
+    }
+  },
+  
+  "navigation": {
+    "levels": [
+      {
+        "name": "course_list",
+        "link_selector": {
+          "type": "css",
+          "value": "div.title > a::attr(href)"
+        }
+      },
+      {
+        "name": "course",
+        "is_target": true,
+        "sections": [
+          {
+            "name": "main",
+            "url_suffix": "",
+            "fields": ["course_overview", "course_options", "open_days", "fees", "contact_details"]
+          },
+          {
+            "name": "application",
+            "url_suffix": "application-and-selection/",
+            "fields": ["how_to_apply", "application_consideration", "deferrals", "re_applications"]
+          },
+          {
+            "name": "course_details",
+            "url_suffix": "course-details/",
+            "fields": ["course_description", "special_features", "coursework_and_assessment", "course_unit_details"]
+          },
+          {
+            "name": "careers",
+            "url_suffix": "careers/",
+            "fields": ["career_opportunities"]
+          }
+        ]
+      }
+    ]
+  },
+  
+  "external_pages": [
+    {
+      "url": "https://www.alliancembs.manchester.ac.uk/study/masters/masters-entry-requirements/international-entry-requirements/",
+      "field": "china_entry_requirements",
+      "method": "extract_labeled_field",
+      "params": {
+        "field_label": "China",
+        "container_selector": "article.modal--flag.flag--china"
+      }
+    },
+    {
+      "url": "https://www.alliancembs.manchester.ac.uk/study/masters/masters-entry-requirements/",
+      "field": "english_requirements",
+      "method": "extract_by_heading",
+      "params": {
+        "heading_text": "English language",
+        "heading_tags": ["h3"]
+      }
+    }
+  ]
+}

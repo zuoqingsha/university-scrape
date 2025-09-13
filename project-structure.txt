@@ -1,0 +1,30 @@
+# 项目结构
+university_scraper/
+├── scrapy.cfg
+├── requirements.txt
+├── university_scraper/
+│   ├── __init__.py
+│   ├── items.py              # 通用数据项定义
+│   ├── middlewares.py        # 中间件
+│   ├── pipelines.py          # 数据处理管道
+│   ├── settings.py           # 全局设置
+│   ├── spiders/
+│   │   ├── __init__.py
+│   │   ├── base_spider.py    # 基础爬虫类
+│   │   ├── hybrid_spider.py  # 混合型爬虫（静态+少量动态）
+│   │   ├── js_spider.py      # JavaScript爬虫
+│   │   └── form_spider.py    # 表单交互爬虫
+│   └── utils/
+│       ├── __init__.py
+│       ├── config_loader.py  # 配置加载工具
+│       ├── selectors.py      # 选择器管理
+│       ├── navigation.py     # 导航管理
+│       └── processors.py     # 数据处理器
+└── site_configs/             # 网站配置目录
+    ├── templates/            # 配置模板
+    │   ├── static_template.json
+    │   ├── hybrid_template.json
+    │   ├── js_template.json
+    │   └── form_template.json
+    ├── university_a.json     # 大学A的配置
+    └── university_b.json     # 大学B的配置
